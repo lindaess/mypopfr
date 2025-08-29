@@ -1,0 +1,442 @@
+{
+    "HandleCreditCard": {
+        "cardBlocked": "BLOQUEADA",
+        "cardCancelled": "CANCELADA",
+        "paymentDate": "Fecha próximo pago",
+        "minumumPayment": "Pago mínimo",
+        "totalPayment": "Pago Total",
+        "detail": "Detalle",
+        "pay": "Pagar",
+        "value": "Valor",
+        "block": "Bloqueo",
+        "otherValue": "Otro valor",
+        "back": "Atrás",
+        "blockCard": "Bloquear Tarjeta",
+        "unblockCard": "Desbloquear Tarjeta",
+        "confirmPaymentTitle": "Confirmación",
+        "confirmPaymentText": "Continuar con el pago",
+        "confirmPaymentContinue": "Continuar",
+        "confirmPaymentBack": "Atrás",
+        "successfulPaymentTitle": "¡Pago Exitoso!",
+        "unsuccessfulPaymentTitel": "Pago No Exitoso",
+        "unsuccessfulPaymentText": "Inténtalo más tarde",
+        "maxValueTitle": "Valor Máximo",
+        "maxValueText": "El valor de pago no puede exceder el pago total de tu producto",
+        "reference": "Referencia",
+        "blockingErrorText": "Inténtalo en unos minutos",
+        "successfulBlock": "Bloqueo Exitoso",
+        "successfulUnblock": "Desbloqueo Exitoso",
+        "otpInstructions": "Ingresa el código"
+    },
+    "CreditCardStatement": {
+        "authorization": "Autorización",
+        "secuence": "Secuencia",
+        "onlinePayment": "Pago en línea",
+        "onlinePurchase": "Compra en línea",
+        "installments": "Cuotas",
+        "noMovements": "Sin Movimientos",
+        "paid": "Pagado",
+        "paidText": "Esta compra ya está paga",
+        "back": "Atrás",
+        "totalPayment": "Pago Total",
+        "otherValue": "Otro valor",
+        "value": "Valor",
+        "maxValueTitle": "Valor Máximo",
+        "maxValueText": "El valor de pago no puede exceder el pago total de tu producto",
+        "successfulPaymentTitle": "¡Pago Exitoso!",
+        "unsuccessfulPaymentTitel": "Pago No Exitoso",
+        "unsuccessfulPaymentText": "Inténtalo más tarde",
+        "confirmPaymentTitle": "Confirmación",
+        "confirmPaymentText": "Continuar con el pago",
+        "confirmPaymentContinue": "Continuar",
+        "confirmPaymentBack": "Atrás",
+        "pay": "Pagar"
+    },
+    "PurchaseSimulator": {
+        "installments": "Cuotas",
+        "cardSelection": "Selecciona tu tarjeta",
+        "purchaseValue": "Valor compra",
+        "merchant": "Comercio",
+        "scan": "Escanea",
+        "buy": "Comprar",
+        "otpInstructions": "Ingresa el código",
+        "successfulPayment": "Pago Exitoso",
+        "unsuccessfulPaymentText": "Transacción declinada. Comuníquese con la entidad.",
+        "reference": "Referencia"
+    },
+    "QrGenerator": {
+        "purchaseValue": "Valor compra",
+        "generate": "Generar"
+    },
+    "NavBar": {
+        "actions": "Acciones",
+        "exit": "SALIR",
+        "cards": "Tarjetas",
+        "purchase": "Compra TC",
+        "newCard": "Nueva Tarjeta",
+        "qrPayment": "Pago QR",
+        "loan": "Crédito",
+        "createPaymentKey": "Nueva Llave",
+        "getPaymentKey": "Tus Llaves",
+
+        "gracePlan": "Perfil Mi Plan\u2122",
+        "planCharts": "MyLifePortfolio\u2122",
+        "meetingsRecord": "Grabación de Reuniones",
+        "connectWithAdvisor": "Connect with My Advisor",
+        "referAFriend": "Refiere un amigo",
+        "comingSoon": "Muy Pronto...",
+        "retirementJournal": "Diario de Retiro",
+        "exploreTopics": "Explorar Temas",
+        "resourcesInsights": "Recursos e Información",
+        "navigate": "Navegar",
+        "logout": "Salir",
+        "home": "Inicio"
+    },
+    "CreateCreditCard": {
+        "Congratulations": "¡Felicitaciones!",
+        "preApproved": "Tienes una nueva tarjeta preaprobada",
+        "rate": "Tasa de interés",
+        "apr": "E.A.",
+        "accept": "Aceptar",
+        "decline": "Rechazar",
+        "agreement": "Contrato Tarjeta de Credito",
+        "note": "Pagaré Tarjeta de Crédito",
+        "back": "Atrás",
+        "Accept": "Aceptar",
+        "cardCreate": "Tu tarjeta ha sido creada",
+        "errorcardCreation": "Creación No Exitosa",
+        "declined": "Lo Sentimos",
+        "cardDeclineddueToRisk": "Tu tarjeta ha sido declinada"
+    },
+    "Profile": {
+        "security": "Seguridad",
+        "language": "Lenguaje"
+    },
+    "Register": {
+        "email": "Correo Electrónico",
+        "password": "Contraseña",
+        "pwdHelper": "La clave debe ser de mínimo 8 caracteres y debe contener: minúsculas, mayúsculas, números y alguno de estos símbolos ($@$!%*#?&). Por ejemplo: MiClave25*",
+        "restrictedEmailTitle": "Correo restringido",
+        "restrictedEmail": "Este correo está restringido debido a temas de seguridad",
+        "invalidEmailTitle": "Correo inválido",
+        "invalidEmail": "Por favor ingresa un correo válido",
+        "newUserTitle": "Usuario creado",
+        "confirmationRequired": "Confirmación Requerida",
+        "authConditionEmail": "Por favor confirma tu correo electrónico a través del correo que acabamos de enviarte y después presiona continuar",
+        "emailConfirm": "Confirmado",
+        "duplicatedUsername": "Usuario Duplicado",
+        "duplicatedEmail": "Correo Duplicado",
+        "registerError": "Ocurrió un error al crear tu usuario",
+        "alreadyRegistered": "¿Ya tienes una cuenta? Inicia sesión",
+        "createPassword": "Crea tu contraseña",
+        "acceptPrivaceConsent": "Acepto la autorización de tratamiento de datos",
+        "privacyConsent": "Autorización de tratamiento de datos",
+        "requiredInfo": "Información requerida",
+        "missingPrivacyConsent": "Para continuar, debes aceptar la autorización de tratamiento de datos",
+        "biometricSuccessfull": "Registro biométrico exitoso",
+        "biometricError": "Registro biométrico no creado",
+        "slogan": "Your Personal Hub for Product Teams\u2122",
+        "continueButton": "Continuar",
+        "footerText": "\u00A92025 Todos los Derechos Reservados MyPop",
+        "emailExplanation": "Ingresa tu correo electrónico"
+
+    },
+    "Login": {
+        "email": "Correo Electrónico",
+        "password": "Contraseña",
+        "incorrectCredentials": "Usuario o contraseña incorrecto",
+        "accountBlocked": "Cuenta bloqueada",
+        "accountBlockedText": "Tu cuenta ha sido bloqueada por superar el número máximo de intentos fallidos",
+        "requestError": "Ocurrió un error",
+        "passwordForgotten": "¿Olvidaste tu acceso? Restaura tu contraseña aquí.",
+        "confirmationRequired": "Confirmación Requerida",
+        "authConditionEmail": "Por favor confirma tu correo electrónico a través del correo que acabamos de enviarte y después presiona continuar",
+        "userNotDevice": "Usuario no asociado a este dispositivo",
+        "notRegister": "¿No tienes una cuenta? Regístrate Ya",
+        "okButton": "Continuar"
+    },
+    "AMLForm": {
+        "stepName": "Identificación y Contacto",
+        "multipleStepsNames":{
+            "firstStep": "Identificación y Contacto",
+            "secondStep": "Demográfica y Financiera"
+        },
+
+        "missingFields": "Campos faltantes",
+        "missingFieldsText": "Completa todos los campos"
+    },
+    "IDInformation": {
+        "profileType": {
+            "merchant": "Comercio",
+            "user": "Usuario"
+        },
+        "clientType": {
+            "person": "Persona Natural",
+            "company": "Persona Jurídica"
+        },
+        "clientIdTypes":{
+            "nationalId": "Cédula",
+            "passport": "Pasaporte",
+            "foreignId": "Cédula de extranjería"
+        },
+        "representativeIdTypes": {
+            "nationalId": "Cédula",
+            "passport": "Pasaporte",
+            "foreignId": "Cédula de extranjería"
+        },
+        "profile": "Tipo de usuario",
+        "personType": "Tipo de persona",
+        "name": "Nombres",
+        "firstName": "Primer nombre",
+        "secondName": "Segundo nombre",
+        "lastName": "Apellidos",
+        "firstLastName": "Primer apellido",
+        "secondLastName": "Segundo apellido",
+        "idType": "Tipo de identificación",
+        "idNumbre": "Número de identificación",
+        "address": "Dirección",
+        "country": "País",
+        "city": "Ciudad",
+        "notFoundCity": "Ciudad no encontrada",
+        "geoState": "Departamento",
+        "notFoundGeoState": "Departamento no encontrado",
+        "countryNotFound": "País no encontrado",
+        "phone": "Celular",
+        "businessName": "Razón Social",
+        "CompanyId": "NIT",
+        "companyType": "Tipo de compañía",
+        "representativeInfo": "Información Representante Legal",
+        
+        "studyLevel": "Nivel de estudios",
+        "residenceType": "Tipo de vivienda",
+        "maritalStatus": "Estado civil",
+        "employmentType": "Tipo de empleo",
+        "scoioeconomicStratum": "Estrato",
+        "dependents": "Dependientes",
+        "jobType": "Tipo de empleo",
+        "companyName": "Nombre de la compañía",
+        "monthlyIncome": "Ingreso mensual",
+        "otherIncome": "Otro ingreso",
+        "totalExpenses": "Gastos totales",
+        "totalAssets": "Activos totales",
+        "totalLiabilities": "Pasivos totales",
+
+        "uniqueCode": "Código Único",
+        "telephone": "Telefono fijo",
+
+        "studyLevels": {
+            "primarySchool": "Primaria",
+            "secondarySchool": "Secundaria",
+            "technologist": "Tecnólogo",
+            "college": "Universitario",
+            "specialization": "Especialización",
+            "master": "Maestría",
+            "phd": "Doctorado",
+            "none": "Ninguna",
+            "other": "Otra"
+        },
+
+        "residenceTypes": {
+            "otherResidence": "OTRAS VIVIENDAS",
+            "renting": "ARRENDADA",
+            "owner": "PROPIA",
+            "family": "FAMILIAR"
+        },
+
+        "maritialStatusTypes": {
+            "religious": "RELIGIOSO",
+            "widow": "VIUDO",
+            "separated": "SEPARADO",
+            "divorced": "DIVORCIADO",
+            "cohabitation": "UNIÓN LIBRE",
+            "single": "SOLTERO",
+            "married": "CASADO",
+            "other": "OTRO"
+        },
+
+        "employmentTypes": {
+            "partnerEmployee": "EMPLEADO SOCIO",
+            "employee": "EMPLEADO",
+            "homemaker": "AMA DE CASA",
+            "partner": "SOCIO",
+            "selfEmployed": "INDEPENDIENTE",
+            "retired": "JUBILADO",
+            "other": "OTRO"
+        },
+
+        "companyTypes": {
+            "limitedCompany": "SOCIEDAD ANÓNIMA",
+            "nonProfit": "SIN ÁNIMO DE LUCRO",
+            "privateLimitedCompany": "LIMITADA",
+            "singlePersonCompany": "EMPRESA UNIPERSONAL",
+            "partnership": "DE HECHO",
+            "limitedPartnership": "COMANDITA SIMPLE",
+            "limitedPartnershipWithShares": "COMANDITA POR ACCIONES",
+            "publicEntity": "ENTIDAD OFICIAL",
+            "cooperative": "COOPERATIVAS",
+            "precooperative": "PRECOOPERATIVA",
+            "employeeFunds": "FONDOS DE EMPLEADOS",
+            "sas": "SOCIEDAD ANONIMA SIMPLIFICADA",
+            "associatedLaborCompany": "EMPRESA ASOCIADA DE TRABAJO",
+            "workersPartnership": "EMPRESA ASOCIADA DE TRABAJO",
+            "workerCooperative": "COOPERATIVA DE TRABAJO ASOCIAD",
+            "other": "OTRA"
+        },
+
+        "incocreditoCode": {
+            "yes": "Sí",
+            "no": "No"
+        },
+        "incocreditoCodeLable": "¿Cuentas con un código de Incocrédito?",
+        "mcc": "MCC",
+
+        "bankInfo": {
+            "bankAccountType": "Tipo de cuenta bancaria",
+            "bankAccountTypes": {
+                "savings": "Ahorros",
+                "checking": "Corriente"
+            },
+            "bankAccountNumber": "Número cuenta bancaria",
+            "bank": "Banco"
+        }
+    },
+
+    "NoCardMessage": "No tienes tarjetas creadas",
+
+    "PersonalInformation": {
+
+        "profileTypes" : {
+            "user": "Individuo",
+            "advisor": "Asesor"
+        },
+
+        "clientIdTypes": {
+            "driverLicense": "Licencia de Conducir",
+            "stateIdCard": "Identificación Estatal",
+            "greencard": "Green Card",
+            "socialSecurity": "Seguro Social",
+            "passport": "Pasaporte"
+        },
+
+        "alreadyRetired": {
+            "yes": "Sí",
+            "no": "No"
+        },
+
+        "practices":{
+            "independent": "Independiente",
+            "ria": "RIA",
+            "insuranceAgent": "Agente de Seguros"
+        },
+        
+
+        "personalInformation": "Tu Camino Inicia Acá - Compartenos Alguna Infomración",
+        "clientType": "Regístrate como",
+        "name": "Nombre",
+        "lastName": "Apellido",
+        "idType": "Tipo de identificación",
+        "idNumber": "Número de identificación",
+        "country": "País",
+        "nonCountry": "País no encontrado",
+        "state": "Estado",
+        "nonState": "Estado no encontrado",
+        "city": "Ciudad",
+        "nonCity": "Ciudad no encontrada",
+        "phone": "Número de Contacto",
+        "address": "Dirección Oficina",
+        "submit": "Empecemos",
+        "errorSubmiting": "Error al enviar la información",
+        "dateOfBirth": "Fecha de Nacimiento",
+        "retiredLabel": "¿Ya estás retirado?",
+        "zipCode": "Zip Code",
+        "practiceType": "Tipo de Práctica",
+        "highlights": "Aviso de Privacidadvy Términos",
+        "advisorHighlights": "Aviso de Privacidad y Términos para Asesores",
+        "retirementStatus": "Estado de Jubilación"
+    },
+
+    "HandleProfile" : {
+        "grace": "Habla con Grace\u2122",
+        "yourData": "Perfil Mi Plan\u2122",
+        "goals": "Mis Metas",
+        "plan": "MyLifePortfolio\u2122",
+        "meetingsRecord": "Grabación de Reuniones",
+        "connectWithAdvisor": "Connect with My Advisor",
+        "referAFriend": "Refiere un amigo",
+        "comingSoon": "Muy Pronto...",
+
+        "profile": "Perfil",
+        "clients": "Clientes",
+        "clientsDashboard": "Planes Clientes",
+
+        "consumers": "Consumidores",
+        "advisors": "Asesores",
+        "planStructure": "Estructura del Plan",
+        "newTopic": "Nuevo Tema",
+        "newQuestion": "Nueva Pregunta",
+        "newAnswer": "Nueva Respuesta",
+        "changeTopics": "Cambiar Tópicos",
+        "changeQuestions": "Cambiar Preguntas",
+        "changeAnswers": "Cambiar Respuestas",
+        "graceConfig": "Configuración Grace",
+        "systemPrompts": "Prompts Sistema",
+        "sessions": "Sesiones",
+        "clientsSessions": "Sesiones Clientes",
+        "manageClients": "Admin Clientes",
+        "logOut": "Cerrar Sesión",
+
+        "clientsPlan": "Plan Clientes",
+        "newClient": "Nuevo Cliente",
+        "startAPlan": "Iniciar un Plan"
+    },
+
+    "PasswordRecovery": {
+        "recoverPwd": "Recupera tu Contraseña",
+        "recoveryPwdSteps": "Ingresa el correo electrónico registrado. Recibirás un correo electrónico para reestablecer tu contraseña.",
+        "invalidEmail": "Correo inválido",
+        "email": "Correo Electrónico"
+        
+    },
+
+    "ResetPassword": {  
+        "password": "Contraseña",
+        "resetPwd": "Reestablecer Contraseña",
+        "newPwd": "Nueva Contraseña",
+        "confirmPwd": "Confirma Contraseña",
+        "pwdHelper": "La clave debe ser de mínimo 8 caracteres y debe contener: minúsculas, mayúsculas, números y alguno de estos símbolos ($@$!%*#?&). Por ejemplo: MiClave25*",
+        "resetPwdError": "Error al reestablecer la contraseña",
+        "resetPwdSuccess": "Contraseña reestablecida con éxito",
+        "passwordsDontMatch": "Las contraseñas no coinciden"
+    },
+
+    "ConsumerPlan": {
+        "manualForm": "Formulario Manual"
+    },
+
+    "LlmQuestionsChat": {
+        "topicCompletedMessage": "Tus respuestas han sido guardadas. Grace\u2122 está analizando tus respuestas para alinearlas con tus metas",
+        "disclaimer": "Grace\u2122 es una asistente de IA diseñada para apoyar tu planificación de jubilación. Aunque se adapta a tu información, recuerda que está aquí para guiarte, no para reemplazar el consejo de un experto",
+        "quickForm": "Preferir un formulario rápido en su lugar?",
+        "howItWorks": "Cómo funciona",
+        "dropzoneActive": "Archivo cargado",
+        "dropzoneText": "Haz click o arrastra archivos"
+    },
+
+    "ConsumerPlanCalculation": {
+        "pieTitle": "Balance and Tu portafolio de vida\u2122",
+        "pieSubtitle": "Basado en tu evaluación, recomendamos enfocar tu tiempo y energía en las secciones más grandes mostradas aquí.",
+        "pieExplanationTitle": "Entendiendo tu balance",
+        "largerSection": "Sección más grande",
+        "largerSectionExplanation": "Áreas que necesitan más atención en este momento",
+        "eachWeight": "Cada %",
+        "eachWeightExplanation": "Muestra el peso en tu viaje de jubilación",
+        "balance": "Balance",
+        "balanceExplanation": "Cambia a medida que tus prioridades y metas evolucionan",
+        "needAction": "¿Necesitas tomar acción?",
+        "needActionExplanation": "Habla con Grace\u2122 sobre implementar tus recomendaciones de plan. Ella te ayudará a descomponer tus próximos pasos en acciones manejables."
+    },
+
+    "TopicSummary":{
+        "GraceReadyMsg": "Grace\u2122 está lista con los detalles de tu plan de retiro para guiarte a través de este tema"
+    }
+}

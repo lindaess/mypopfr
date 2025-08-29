@@ -1,0 +1,450 @@
+{
+    "HandleCreditCard": {
+        "cardBlocked": "BLOCKED",
+        "cardCancelled": "CANCELLED",
+        "paymentDate": "Next payment date",
+        "minumumPayment": "Minimum payment",
+        "totalPayment": "Total Payment",
+        "detail": "Detail",
+        "pay": "Pay",
+        "value": "Value",
+        "block": "Block",
+        "otherValue": "Other Value",
+        "back": "Back",
+        "blockCard": "Block Card",
+        "unblockCard": "Unblock Card",
+        "confirmPaymentTitle": "Confirmation",
+        "confirmPaymentText": "Continue with payment",
+        "confirmPaymentContinue": "Continue",
+        "confirmPaymentBack": "Back",
+        "successfulPaymentTitle": "¡Successful Payment!",
+        "unsuccessfulPaymentTitel": "Unsuccessful Payment",
+        "unsuccessfulPaymentText": "Try it later",
+        "maxValueTitle": "Maximum Value",
+        "maxValueText": "The payment value cannot be greater than the total payment value",
+        "reference": "Reference",
+        "blockingErrorText": "Try it again in a few minutes",
+        "successfulBlock": "Successful Block",
+        "successfulUnblock": "Successful Unblock",
+        "otpInstructions": "Enter the code"
+    },
+    "CreditCardStatement": {
+        "authorization": "Authorization",
+        "secuence": "Secuence",
+        "onlinePayment": "Online payment",
+        "onlinePurchase": "Online purchase",
+        "installments": "Installments",
+        "noMovements": "Without movements",
+        "paid": "Paid",
+        "paidText": "This purchase has already been paid",
+        "back": "Back",
+        "totalPayment": "Total Payment",
+        "otherValue": "Other Value",
+        "value": "Value",
+        "maxValueTitle": "Maximum Value",
+        "maxValueText": "The payment value cannot be greater than the total payment value",
+        "successfulPaymentTitle": "¡Successful Payment!",
+        "unsuccessfulPaymentTitel": "Unsuccessful Payment",
+        "unsuccessfulPaymentText": "Try it later",
+        "confirmPaymentTitle": "Confirmation",
+        "confirmPaymentText": "Continue with payment",
+        "confirmPaymentContinue": "Continue",
+        "confirmPaymentBack": "Back",
+        "pay": "Pay"
+    },
+    "PurchaseSimulator": {
+        "installments": "Installments",
+        "cardSelection": "Select your card",
+        "purchaseValue": "Purchase value",
+        "merchant": "Merchant",
+        "scan": "Scan",
+        "buy": "Buy",
+        "otpInstructions": "Enter the code",
+        "successfulPayment": "Successful Payment",
+        "unsuccessfulPaymentText": "Declined transaction. Contact us.",
+        "reference": "Reference"
+    },
+    "QrGenerator": {
+        "purchaseValue": "Purchase Value",
+        "generate": "Generate"
+    },
+    "NavBar": {
+        "actions": "Actions",
+        "exit": "Log Out",
+        "cards": "Cards",
+        "purchase": "Purchase",
+        "newCard": "New Card",
+        "qrPayment": "QR Payment",
+        "loan": "Loan",
+        "createPaymentKey": "New Key",
+        "getPaymentKey": "Your Keys",
+
+        "gracePlan": "My Plan\u2122 Profile",
+        "planCharts": "MyLifePortfolio\u2122",
+        "meetingsRecord": "Meeting Notes",
+        "connectWithAdvisor": "Connect with My Advisor",
+        "referAFriend": "Refer a Friend",
+        "comingSoon": "Coming Soon...",
+        "retirementJournal": "Retirement Journal",
+        "exploreTopics": "Explore Topics",
+        "resourcesInsights": "Resources & Insights",
+        "navigate": "Navigate",
+        "logout": "Log Out",
+        "home": "Home"
+        
+    },
+    "CreateCreditCard": {
+        "Congratulations": "¡Congratulations!",
+        "preApproved": "You have a new pre-approved card",
+        "rate": "Interest rate",
+        "apr": "APR",
+        "accept": "Accept",
+        "decline": "Decline",
+        "agreement": "Credit Card Agreement",
+        "note": "Credit Card Note",
+        "back": "Back",
+        "Accept": "Accept",
+        "cardCreate": "Your card has been created",
+        "errorcardCreation": "Unsuccessful Request",
+        "declined": "We are sorry",
+        "cardDeclineddueToRisk": "Your card has been declined"
+    },
+    "Profile": {
+        "security": "Security",
+        "language": "Language"
+    },
+    "Register": {
+        "email": "Email",
+        "password": "Password",
+        "pwdHelper": "The password must have at least 8 characters. Including 1 number, 1 uppercase and a special character ($@$!%*#?&). Example: MyPassword25*",
+        "restrictedEmailTitle": "Restricted Email",
+        "restrictedEmail": "The email is restricted due to security issues",
+        "invalidEmailTitle": "Invalid Email",
+        "invalidEmail": "Please enter a valid email",
+        "newUserTitle": "User created",
+        "confirmationRequired": "Confirmation Required",
+        "authConditionEmail": "Please confirm your email and then press the confirmation button",
+        "emailConfirm": "Confirmed",
+        "duplicatedUsername": "Duplicated User",
+        "duplicatedEmail": "Duplicated Email",
+        "registerError": "An error occured while creating your user",
+        "alreadyRegistered": "Already have an account? Log in",
+        "createPassword": "Create your password",
+        "acceptPrivaceConsent": "I accept the privacy consent",
+        "privacyConsent": "Privacy Consent",
+        "requiredInfo": "Information required",
+        "missingPrivacyConsent": "To continue you must accept the privacy consent",
+        "biometricSuccessfull": "Biometric registration successful",
+        "biometricError": "Biometric registration not created",
+        "slogan": "Your Personal Hub for Product Teams\u2122",
+        "continueButton": "Continue",
+        "footerText": "\u00A92025 All Rights Reserved MyPop.",
+        "emailExplanation": "Enter your email address"
+
+    },
+    "Login": {
+        "email": "Email",
+        "password": "Password",
+        "incorrectCredentials": "Incorrect Credentials",
+        "accountBlocked": "Account Blocked",
+        "accountBlockedText": "Your account has been locked due to several failed attempts",
+        "requestError": "Error in the request",
+        "passwordForgotten": "Forgot your login? Restore your access here",
+        "confirmationRequired": "Confirmation Required",
+        "authConditionEmail": "Please confirm your email and then push the confirmation button",
+        "userNotDevice": "This user is not associated with this device",
+        "notRegister": "Don’t have an account? Sign Up Now",
+        "okButton": "Continue"
+    },
+
+    "AMLForm": {
+        "stepName": "Identification and Contact",
+        "multipleStepsNames":{
+            "firstStep": "Identification and Contact",
+            "secondStep": "Demographic and Financial"
+        },
+        "missingFields": "Missing Fields",
+        "missingFieldsText": "You must complete all the required fields"
+    },
+    "IDInformation": {
+        "profileType": {
+            "merchant": "Merchant",
+            "user": "User"
+        },
+        "clientType": {
+            "person": "Person",
+            "company": "Company"
+        },
+        "clientIdTypes":{
+            "nationalId": "National Identification",
+            "passport": "Passport",
+            "foreignId": "Foreign Identification"
+        },
+        "representativeIdTypes": {
+            "nationalId": "National Identification",
+            "passport": "Passport",
+            "foreignId": "Foreign Identification"
+        },
+        "profile": "Type of user",
+        "personType": "Type of person",
+        "name": "Name",
+        "firstName": "Name",
+        "secondName": "Middle name",
+        "lastName": "Last Name",
+        "firstLastName": "Last Name",
+        "secondLastName": "Mother last Name",
+        "idType": "Identification Type",
+        "idNumbre": "Identification Number",
+        "address": "Address",
+        "country": "Country",
+        "city": "City",
+        "notFoundCity": "City not found",
+        "geoState": "State",
+        "notFoundGeoState": "State not found",
+        "countryNotFound": "Country not found",
+        "phone": "Phone",
+        "businessName": "Business Name",
+        "CompanyId": "Company Identification",
+        "companyType": "Company type",
+        "representativeInfo": "Legal Representative Information",
+        
+        "studyLevel": "Study Level",
+        "residenceType": "Residence Type",
+        "maritalStatus": "Marital Status",
+        "employmentType": "Employment Type",
+        "scoioeconomicStratum": "Socioeconomic Stratum",
+        "dependents": "Dependents",
+        "jobType": "Job Type",
+        "companyName": "Company Name",
+        "monthlyIncome": "Monthly Income",
+        "otherIncome": "Other Income",
+        "totalExpenses": "Total Expenses",
+        "totalAssets": "Total Assets",
+        "totalLiabilities": "Total Liabilities",
+
+        "uniqueCode": "Unique Code",
+        "telephone": "Telephone",
+
+        "studyLevels": {
+            "primarySchool": "Primary School",
+            "secondarySchool": "Secondary School",
+            "technologist": "technologist",
+            "college": "Undergraduate",
+            "specialization": "Certification",
+            "master": "Master",
+            "phd": "Phd",
+            "none": "None",
+            "other": "Other"
+        },
+
+        "residenceTypes": {
+            "otherResidence": "Other Residence",
+            "renting": "Renting",
+            "owner": "Owner",
+            "family": "Family Home"
+        },
+
+        "maritialStatusTypes": {
+            "religious": "Religious",
+            "widow": "Widow",
+            "separated": "Separated",
+            "divorced": "Divorced",
+            "cohabitation": "Cohabitation",
+            "single": "Single",
+            "married": "Married",
+            "other": "Other"
+        },
+
+        "employmentTypes": {
+            "partnerEmployee": "Partner Employee",
+            "employee": "Employee",
+            "homemaker": "Homemaker",
+            "partner": "Partner",
+            "selfEmployed": "Self Employed",
+            "retired": "Retired",
+            "other": "Other"
+        },
+
+        "companyTypes": {
+            "limitedCompany": "Public Limited Company",
+            "nonProfit": "Non Profit",
+            "privateLimitedCompany": "Private Limited Company",
+            "singlePersonCompany": "Single Person Company",
+            "partnership": "Partnership",
+            "limitedPartnership": "limitedPartnership",
+            "limitedPartnershipWithShares": "Limite Partnership With Shares",
+            "publicEntity": "Public Entity",
+            "cooperative": "Cooperative",
+            "precooperative": "Pre-cooperative",
+            "employeeFunds": "Employee Funds",
+            "sas": "Limited Simplified",
+            "associatedLaborCompany": "Associated Labor Company",
+            "workersPartnership": "Workers Partnership",
+            "workerCooperative": "Worker Cooperative",
+            "other": "Other"
+        },
+
+        "incocreditoCode": {
+            "yes": "Yes",
+            "No": "No"
+        },
+        "incocreditoCodeLable": "Incocredito code exists?",
+        "mcc": "MCC",
+
+        "bankInfo": {
+            "bankAccountType": "Bank Account Type",
+            "bankAccountTypes": {
+                "savings": "Savings",
+                "checking": "Checking"
+            },
+            "bankAccountNumber": "Bank Account Number",
+            "bank": "Bank"
+        }
+
+    },
+
+    "NoCardMessage": "You don't have any cards",
+
+    "PersonalInformation": {
+
+        "profileTypes" : {
+            "user": "Individual",
+            "advisor": "Advisor"
+        },
+
+        "clientIdTypes": {
+            "driverLicense": "Driver License",
+            "stateIdCard": "State ID Card",
+            "greencard": "Green Card",
+            "socialSecurity": "Social Security",
+            "passport": "Passport"
+        },
+
+        "alreadyRetired": {
+            "yes": "Yes",
+            "no": "No"
+        },
+
+        "practices":{
+            "independent": "Independent",
+            "ria": "RIA",
+            "insuranceAgent": "Insurance Agent"
+        },
+
+        "personalInformation": "Your Journey Starts Here - Share a Bit About You",
+        "clientType": "Log in As",
+        "name": "First name",
+        "lastName": "Last name",
+        "idType": "Identification Type",
+        "idNumber": "Identification Number",
+        "country": "Country",
+        "nonCountry": "Country not found",
+        "state": "State",
+        "nonState": "State not found",
+        "city": "City",
+        "nonCity": "City not found",
+        "phone": "Contact Number",
+        "address": "Office Address",
+        "submit": "Submit and get started",
+        "errorSubmiting": "Error Submiting Personal Information",
+        "dateOfBirth": "DOB",
+        "retiredLabel": "Are you retired yet?",
+        "zipCode": "Zip Code",
+        "practiceType": "Practice Type",
+        "highlights": "Privacy & Policy Highlights",
+        "advisorHighlights": "Privacy & Policy Highlights For Advisors",
+        "retirementStatus": "Retirement Status"
+
+    },
+
+    "HandleProfile" : {
+        "grace": "Talk to Grace\u2122",
+        "yourData": "My Plan\u2122 Profile",
+        "goals": "My Goals",
+        "plan": "MyLifePortfolio\u2122",
+        "meetingsRecord": "Record Meeting Notes",
+        "connectWithAdvisor": "Connect with My Advisor",
+        "referAFriend": "Refer a Friend",
+        "comingSoon": "Coming Soon...",
+
+
+        "profile": "Profile",
+        "clients": "Clients",
+        "clientsDashboard": "Client plans",
+
+        "consumers": "Consumers",
+        "advisors": "Advisors",
+        "planStructure": "Plan Structure",
+        "newTopic": "New Topic",
+        "newQuestion": "New Question",
+        "newAnswer": "New Answer",
+        "changeTopics": "Change Topics",
+        "changeQuestions": "Change Questions",
+        "changeAnswers": "Change Answers",
+        "graceConfig": "Grace Configuration",
+        "systemPrompts": "System Prompts",
+        "sessions": "Sessions",
+        "clientsSessions": "Clients Sessions",
+        "manageClients": "Manage Clients",
+        "logOut": "Log Out",
+
+        "clientsPlan": "Clients Plan",
+        "newClient": "New Client",
+        "startAPlan": "Start a Plan"
+    },
+
+    "PasswordRecovery": {
+        "recoverPwd": "Recover your password",
+        "recoveryPwdSteps": "Enter your email and we will send you a link to recover your password",
+        "emailSent": "Email sent",
+        "invalidEmail": "Invalid Email",
+        "email": "Email"
+
+    },
+
+    "ResetPassword": {
+        "password": "Password",
+        "resetPwd": "Reset your password",
+        "newPwd": "New Password",
+        "confirmPwd": "Confirm Password",
+        "pwdHelper": "The password must have at least 8 characters. Including 1 number, 1 uppercase and a special character ($@$!%*#?&). Example: MyPassword25*",
+        "resetPwdError": "Error resetting password",
+        "resetPwdSuccess": "Password reset successfully",
+        "passwordsDontMatch": "Passwords don't match"
+        
+    },
+
+    "ConsumerPlan": {
+        "manualForm": "Manual Form"
+    },
+
+    "LlmQuestionsChat": {
+        "topicCompletedMessage": "Your answers are secured! Grace\u2122 is analyzing your answers to align it with your goals.",
+        "disclaimer": "Grace\u2122 is an AI assistant designed to support your retirement planning. While she adapts to your input, remember she’s here to guide—not replace expert advice",
+        "quickForm": "Prefer a quick form instead?",
+        "howItWorks": "How it works",
+        "dropzoneActive": "File uploaded",
+        "dropzoneText": "Click or drag files here"
+    },
+
+    "ConsumerPlanCalculation": {
+        "pieTitle": "Your Life Portfolio\u2122",
+        "pieSubtitle": "Based on your assessment, we recommend focusing your time and energy on the larger sections shown here.",
+        "pieExplanationTitle": "Understanding your balance",
+        "largerSection": "Larger section",
+        "largerSectionExplanation": "Areas needing more focus right now",
+        "eachWeight": "Each %",
+        "eachWeightExplanation": "shows the weighted importance in your retirement journey",
+        "balance": "Balance",
+        "balanceExplanation": "shifts as your priorities and goals evolve",
+        "needAction": "Need to take action?",
+        "needActionExplanation": "Chat with Grace\u2122 about implementing your plan recommendations. She'll help break down your next steps into manageable actions."
+    },
+
+    "TopicSummary":{
+        "GraceReadyMsg": "Grace\u2122 is ready with your retirement plan details to guide you through this topic"
+    } 
+
+
+    
+}
