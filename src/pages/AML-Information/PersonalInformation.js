@@ -24,7 +24,7 @@ import dayjs from "dayjs";
 import swal from "sweetalert";
 import {persistPersonalInfo} from '../../utilityFunctions/WellnessUtil';
 import Colors from "../../components/ui/Colors";
-import {usaStates, usaCitiesByState} from "../../Api"
+import { ukTerritories } from "../../Api"
 import { useTranslation } from 'react-i18next';
 import { useHistory } from "react-router-dom";
 import CustomLoader from "../../components/CustomLoader";
@@ -55,40 +55,36 @@ export default function PersonalInformation(props) {
     
     const clientIdTypes = [
         {
-          type: "driverLicense",
-          label: t("PersonalInformation.clientIdTypes.driverLicense")
-        },
-        {
-          type: "stateIdCard",
-          label: t("PersonalInformation.clientIdTypes.stateIdCard")
-        },
-        {
-          type: "greencard",
-          label: t("PersonalInformation.clientIdTypes.greencard")
-        },
-        {
-          type: "socialSecurity",
-          label: t("PersonalInformation.clientIdTypes.socialSecurity")
-        },
-        {
             type: "passport",
-            label: t("PersonalInformation.clientIdTypes.passport")
+            label: t("PersonalInformation.clientIdTypes.passport", {defaultValue: "Passport (UK/International)"})
+        },
+        {
+            type: "drivingLicence",
+            label: t("PersonalInformation.clientIdTypes.drivingLicence", {defaultValue: "UK Driving Licence"})
+        },
+        {
+            type: "nationalInsurance",
+            label: t("PersonalInformation.clientIdTypes.nationalInsurance", {defaultValue: "National Insurance Number"})
+        },
+        {
+            type: "residencePermit",
+            label: t("PersonalInformation.clientIdTypes.residencePermit", {defaultValue: "Biometric Residence Permit"})
         },
     ];
 
     
     const companyIdTypes = [
         {
-            type: "ein",
-            label: "Employer Identification Number (EIN)"
+            type: "companiesHouseNumber",
+            label: "Companies House Registration Number (CRN)"
         },
         {
-            type: "taxId", 
-            label: "Tax ID Number"
+            type: "vatNumber",
+            label: "VAT Registration Number"
         },
         {
-            type: "businessLicense",
-            label: "Business License Number"
+            type: "utr",
+            label: "Unique Taxpayer Reference (UTR)"
         },
         {
             type: "dunsNumber",
@@ -127,7 +123,7 @@ export default function PersonalInformation(props) {
     const [firstName, setFirstName] = React.useState("");
     const [lastName, setLastName] = React.useState("");
     const [idNumber, setIdNumber] = React.useState("");
-    const [state, setState] = React.useState("");
+    const [county, setCounty] = React.useState("");
     const [city, setCity] = React.useState("");
     const [address, setAddress] = React.useState("");
     const [phone, setPhone] = React.useState("");
@@ -139,6 +135,42 @@ export default function PersonalInformation(props) {
     const [companyName, setCompanyName] = React.useState("");
     const [companyIdType, setCompanyIdType] = React.useState("");
     const [companyIdNumber, setCompanyIdNumber] = React.useState("");
+
+    const englandTerritories = React.useMemo(
+        () => ukTerritories.filter((territory) => territory.Territory === "England"),
+        []
+    );
+
+    React.useEffect(() => {
+        onboardingInformation.country = "England";
+        onboardingInformation.countryCode = "GB";
+    }, []);
+
+    const englandCounties = React.useMemo(() => {
+        return [...new Set(englandTerritories.map((territory) => (territory.County || "").trim()))]
+            .filter(Boolean)
+            .sort();
+    }, [englandTerritories]);
+
+    const englandTownsByCounty = React.useMemo(() => {
+        const grouped = {};
+        englandTerritories.forEach(({County = "", Name = ""}) => {
+            const countyKey = (County || "").trim();
+            if(!countyKey){
+                return;
+            }
+            if(!grouped[countyKey]){
+                grouped[countyKey] = new Set();
+            }
+            grouped[countyKey].add((Name || "").trim());
+        });
+
+        const towns = {};
+        Object.keys(grouped).forEach((countyKey) => {
+            towns[countyKey] = Array.from(grouped[countyKey]).filter(Boolean).sort();
+        });
+        return towns;
+    }, [englandTerritories]);
 
     /**
      * Determines the user's profile type based on their authentication roles.
@@ -276,20 +308,20 @@ export default function PersonalInformation(props) {
     
 
     /**
-     * Handles the selection of a US state from the autocomplete dropdown.
-     * Updates the component state and the onboarding information object when a state
-     * is selected. This selection enables the city dropdown for the chosen state.
+     * Handles the selection of an English county from the autocomplete dropdown.
+     * Updates the component state and the onboarding information object when a county
+     * is selected. This selection enables the town/city dropdown for the chosen county.
      * 
-     * @param {Event} e - The change event object from the state autocomplete
-     * @param {string} value - The selected state name
+     * @param {Event} e - The change event object from the county autocomplete
+     * @param {string} value - The selected county name
      * @returns {void}
      */
-    const usaStateChange = (e, value) => {
+    const countyChange = (e, value) => {
         if(!value){
             return;
         }
 
-        setState(value);
+        setCounty(value);
         onboardingInformation.state = value;
     }
 
@@ -568,31 +600,30 @@ export default function PersonalInformation(props) {
                             <Grid item xs={12} sm={6} md={6} sx={{display: "flex", justifyContent: "center"}}>
                                 <Autocomplete 
                                     sx={{textAlign: "start", width: {xs: "90%", sm: "90%", md: "90%"}}}
-                                    options={usaStates}
+                                    options={englandCounties}
                                     getOptionLabel={(option) => option}
                                     clearOnEscape
                                     autoComplete = {true}
-                                    noOptionsText = {t("PersonalInformation.nonState")}
+                                    noOptionsText = {t("PersonalInformation.nonState", {defaultValue: "No counties available"})}
                                     fullWidth
-                                    onChange={usaStateChange}
+                                    onChange={countyChange}
                                     renderInput={(params) => (
-                                    <TextField  {...params} label={t("state")} variant="standard" />
+                                    <TextField  {...params} label={"County"} variant="standard" />
                                     )}
                                 />
                             </Grid>  
-                            {state &&
+                            {county &&
                                 <Grid item xs={12} sm={6} md={6} sx={{display: "flex", justifyContent: "center"}}>
                                     <Autocomplete 
                                         sx={{textAlign: "start", width: {xs: "90%", sm: "90%", md: "90%"}}}
-                                        options={usaCitiesByState.find((el) => el.state === state).cities}
-                                        // getOptionLabel={(option) => option.cities}
+                                        options={englandTownsByCounty[county] || []}
                                         clearOnEscape
                                         autoComplete = {true}
-                                        noOptionsText = {t("PersonalInformation.nonCity")}
+                                        noOptionsText = {t("PersonalInformation.nonCity", {defaultValue: "No towns or cities available"})}
                                         fullWidth
                                         onChange={cityChange}
                                         renderInput={(params) => (
-                                        <TextField  {...params} label={t("city")} variant="standard" />
+                                        <TextField  {...params} label={"Town / City"} variant="standard" />
                                         )}
                                     />
                                 </Grid>
@@ -614,7 +645,7 @@ export default function PersonalInformation(props) {
                                     <TextField
                                         sx={{textAlign: "start", width: {xs: "90%", sm: "90%", md: "90%"}}}
                                         variant="standard"
-                                        label={<Typography variant="body2">{t("PersonalInformation.phone")}</Typography>}
+                                    label={<Typography variant="body2">{t("PersonalInformation.phone", {defaultValue: "Phone"})}</Typography>}
                                         fullWidth
                                         value={phone}
                                         autoComplete="given-phone"
@@ -626,7 +657,7 @@ export default function PersonalInformation(props) {
                                     <TextField
                                         sx={{textAlign: "start", width: {xs: "90%", sm: "90%", md: "90%"}}}
                                         variant="standard"
-                                        label={<Typography variant="body2">{t("PersonalInformation.zipCode")}</Typography>}
+                                    label={<Typography variant="body2">{t("PersonalInformation.postCode", {defaultValue: "Postcode"})}</Typography>}
                                         fullWidth
                                         value={zipCode}
                                         onChange={(e) => zipCodeChange(e)}
@@ -692,7 +723,7 @@ export default function PersonalInformation(props) {
                                     autoComplete="off"
                                 />
                             </Grid>
-                            {companyName && companyIdType && companyIdNumber && firstName && lastName && idType && idNumber && state && city && address && phone && zipCode &&
+                            {companyName && companyIdType && companyIdNumber && firstName && lastName && idType && idNumber && county && city && address && phone && zipCode &&
                                 <Grid item xs={12} sm={12} md={12} sx={{display: "flex", justifyContent: "center"}}>
                                     <Button onClick={submitPersonalInfo} variant="contained" sx={{backgroundColor: Colors.secondary, marginTop: "0.7rem", marginBottom: "2rem"}}>
                                         {t("PersonalInformation.submit")}
