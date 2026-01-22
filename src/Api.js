@@ -47,29 +47,6 @@ const loaderAnimation =
     }}
   />
 
-/**
- * Reference currency for retailer token operations
- * Defines the base currency for financial calculations
- * @type {string} Currency code for retailer operations
- */
-const retailersTokensReferenceCurrency = "COP"
-
-/**
- * Retail operation configuration object
- * Contains settings for retail login functionality and JWT endpoints
- * @type {Object} Retail operation configuration and endpoints
- */
-const retailOperation ={
-  retailLoginEnable: process.env.REACT_APP_ENABLE_RETAIL_LOGIN,
-  retailerJwtEndpoint: process.env.REACT_APP_RETAILER_JWT_ENDPOINT
-};
-
-/**
- * B2B client configuration
- * Identifies the business-to-business client for the application
- * @type {string} B2B client identifier
- */
-const b2bClient = process.env.REACT_APP_CLIENT
 
 /**
  * Username phone configuration flag
@@ -2980,7 +2957,7 @@ const ukTerritories = [
  * Exports all configuration constants and objects for external use
  * Provides access to application configuration throughout the application
  */
-export { wupoServerUri, retailOperation, api, retailersTokensReferenceCurrency, b2bClient, isUsernamePhone, 
+export { wupoServerUri, api, isUsernamePhone, 
   isPhoneVerifyEnabled, webauthnPKRpId, usaStates,  usaCitiesByState, loaderAnimation, ukTerritories};
 
 /**

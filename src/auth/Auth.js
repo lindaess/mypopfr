@@ -18,7 +18,6 @@ import AuthedRoutes from "../AuthedRoutes";
 import Routes from "../Routes";
 import {
   wupoServerUri,
-  retailOperation,
 
 } from "../Api";
 
